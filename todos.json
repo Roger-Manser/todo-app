@@ -1356,5 +1356,22 @@
     "dueDate": null,
     "dueTime": null,
     "updated": "2026-12-01T13:34:31.109Z"
+  },
+  {
+    "id": "mx4tmgqk4h29o4pec1x",
+    "title": "LM440720 Cotiplast - 2. Call neue Ankunft 2.1.27",
+    "category": "Geschäft",
+    "notes": "",
+    "attachments": [],
+    "completed": false,
+    "createdAt": "2026-12-01T14:57:28.892Z",
+    "updatedAt": "2026-12-01T14:57:28.892Z",
+    "completedAt": null,
+    "recurring": false,
+    "recurringInterval": null,
+    "nextDueDate": null,
+    "order": 60,
+    "dueDate": null,
+    "dueTime": null
   }
 ]
