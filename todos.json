@@ -1373,5 +1373,22 @@
     "order": 60,
     "dueDate": null,
     "dueTime": null
+  },
+  {
+    "id": "mx8ohyevdyulfdd93bg",
+    "title": "Liste für GL-Nummer oder Namen in der OPL welche einen Toast auslösen",
+    "category": "Geschäft",
+    "notes": "",
+    "attachments": [],
+    "completed": false,
+    "createdAt": "2026-12-04T07:45:05.143Z",
+    "updatedAt": "2026-12-04T07:45:05.143Z",
+    "completedAt": null,
+    "recurring": false,
+    "recurringInterval": null,
+    "nextDueDate": null,
+    "order": 61,
+    "dueDate": null,
+    "dueTime": null
   }
 ]
