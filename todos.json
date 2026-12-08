@@ -1424,5 +1424,22 @@
     "order": 62,
     "dueDate": null,
     "dueTime": null
+  },
+  {
+    "id": "mxetrpf097fojb5stdt",
+    "title": "RCS Eurostampa 1. Call",
+    "category": "Geschäft",
+    "notes": "",
+    "attachments": [],
+    "completed": false,
+    "createdAt": "2026-12-08T14:59:15.180Z",
+    "updatedAt": "2026-12-08T14:59:15.180Z",
+    "completedAt": null,
+    "recurring": false,
+    "recurringInterval": null,
+    "nextDueDate": null,
+    "order": 63,
+    "dueDate": null,
+    "dueTime": null
   }
 ]
