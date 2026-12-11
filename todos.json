@@ -1441,5 +1441,22 @@
     "order": 63,
     "dueDate": null,
     "dueTime": null
+  },
+  {
+    "id": "mxivfn68lbo8w6j356s",
+    "title": "RCS 651 Marcin - wer macht Schulung?",
+    "category": "Geschäft",
+    "notes": "",
+    "attachments": [],
+    "completed": false,
+    "createdAt": "2026-12-11T10:56:56.336Z",
+    "updatedAt": "2026-12-11T10:56:56.336Z",
+    "completedAt": null,
+    "recurring": false,
+    "recurringInterval": null,
+    "nextDueDate": null,
+    "order": 62,
+    "dueDate": null,
+    "dueTime": null
   }
 ]
