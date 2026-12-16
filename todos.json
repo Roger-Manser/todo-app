@@ -1462,8 +1462,8 @@
   },
   {
     "id": "mxqa3eyncskggv7qcgw",
-    "title": "CCL Label Dä",
-    "category": "Privat",
+    "title": "CCL Label Dänemark - Johannes - was wäre zu machen - mit Helpdesk",
+    "category": "Geschäft",
     "notes": "",
     "attachments": [],
     "completed": false,
@@ -1475,6 +1475,7 @@
     "nextDueDate": null,
     "order": 62,
     "dueDate": null,
-    "dueTime": null
+    "dueTime": null,
+    "updated": "2026-12-16T15:22:08.066Z"
   }
 ]
