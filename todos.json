@@ -1477,5 +1477,22 @@
     "dueDate": null,
     "dueTime": null,
     "updated": "2026-12-16T15:22:08.066Z"
+  },
+  {
+    "id": "mxx0d0rnphlvjjp7kei",
+    "title": "Fielmann Termin ausmachen",
+    "category": "Privat",
+    "notes": "",
+    "attachments": [],
+    "completed": false,
+    "createdAt": "2026-12-21T08:23:38.531Z",
+    "updatedAt": "2026-12-21T08:23:38.531Z",
+    "completedAt": null,
+    "recurring": false,
+    "recurringInterval": null,
+    "nextDueDate": null,
+    "order": 63,
+    "dueDate": null,
+    "dueTime": null
   }
 ]
