@@ -1494,5 +1494,22 @@
     "order": 63,
     "dueDate": null,
     "dueTime": null
+  },
+  {
+    "id": "mxx0frffde5fqpq6zzl",
+    "title": "Restaurant Hirschen Anfragen wegen Mittag",
+    "category": "Privat",
+    "notes": "",
+    "attachments": [],
+    "completed": false,
+    "createdAt": "2026-12-21T08:25:46.395Z",
+    "updatedAt": "2026-12-21T08:25:46.395Z",
+    "completedAt": null,
+    "recurring": false,
+    "recurringInterval": null,
+    "nextDueDate": null,
+    "order": 64,
+    "dueDate": null,
+    "dueTime": null
   }
 ]
