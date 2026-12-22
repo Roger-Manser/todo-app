@@ -1528,5 +1528,22 @@
     "order": 65,
     "dueDate": null,
     "dueTime": null
+  },
+  {
+    "id": "mxz06cd2q704fbi2txd",
+    "title": "neue CC Karte beantragen",
+    "category": "Privat",
+    "notes": "",
+    "attachments": [],
+    "completed": false,
+    "createdAt": "2026-12-22T17:53:59.318Z",
+    "updatedAt": "2026-12-22T17:53:59.318Z",
+    "completedAt": null,
+    "recurring": false,
+    "recurringInterval": null,
+    "nextDueDate": null,
+    "order": 66,
+    "dueDate": null,
+    "dueTime": null
   }
 ]
